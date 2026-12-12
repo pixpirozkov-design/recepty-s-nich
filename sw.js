@@ -1,5 +1,5 @@
 // Service worker: keeps the recipes app available offline
-var CACHE = 'nich-recipes-v1';
+var CACHE = 'nich-recipes-v2';
 var CORE = [
   '.',
   'index.html',
